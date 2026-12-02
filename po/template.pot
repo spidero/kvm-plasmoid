@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kvm-plasmoid\n"
+"Report-Msgid-Bugs-To: https://github.com/spidero/kvm-plasmoid/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: package/contents/config/config.qml:7
+msgid "General"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:24 package/contents/ui/main.qml:29
+msgid "KVM Virtual Machines"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:39 package/contents/ui/FullRepresentation.qml:41 package/contents/ui/main.qml:37
+msgid "Refresh"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:47 package/contents/ui/FullRepresentation.qml:49
+msgid "Configure..."
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:84
+msgid "%1%"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:95
+msgid "Cannot read data"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:95
+msgid "Nothing to show"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:95 package/contents/ui/main.qml:54
+msgid "Loading..."
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:107
+msgid "Updated %1"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:14
+msgid "Refresh every (seconds):"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:21
+msgid "Warn above (%):"
+msgstr ""
+
+#: package/contents/ui/main.qml:57
+msgid "Everything is fine"
+msgstr ""
+
+#: package/contents/ui/main.qml:57
+msgid "1 item needs attention"
+msgid_plural "%1 items need attention"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/main.qml:94
+msgid "Helper failed (exit code %1)"
+msgstr ""

@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Piotr Skwarna"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Your libvirt/KVM virtual machines at a glance: state, IP, usage, start/stop, console and SSH",
+        "Description[pl]": "Maszyny wirtualne libvirt/KVM w jednym miejscu: stan, IP, obciążenie, start/stop, konsola i SSH",
+        "EnabledByDefault": true,
+        "Icon": "computer",
+        "Id": "io.github.spidero.kvmvirtualmachines",
+        "License": "GPL-3.0-or-later",
+        "Name": "KVM Virtual Machines",
+        "Name[pl]": "Maszyny wirtualne KVM",
+        "Version": "0.1.0",
+        "Website": "https://github.com/spidero/kvm-plasmoid"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

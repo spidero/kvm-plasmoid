@@ -1,0 +1,55 @@
+# Polish translation of kvm-plasmoid.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: kvm-plasmoid\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Ogólne"
+
+msgid "KVM Virtual Machines"
+msgstr "Maszyny wirtualne KVM"
+
+msgid "Refresh"
+msgstr "Odśwież"
+
+msgid "Loading..."
+msgstr "Wczytywanie…"
+
+msgid "1 item needs attention"
+msgid_plural "%1 items need attention"
+msgstr[0] "1 element wymaga uwagi"
+msgstr[1] "%1 elementy wymagają uwagi"
+msgstr[2] "%1 elementów wymaga uwagi"
+
+msgid "Everything is fine"
+msgstr "Wszystko w porządku"
+
+msgid "Helper failed (exit code %1)"
+msgstr "Błąd skryptu pomocniczego (kod wyjścia %1)"
+
+msgid "Configure..."
+msgstr "Konfiguruj…"
+
+msgid "%1%"
+msgstr "%1%"
+
+msgid "Cannot read data"
+msgstr "Nie można odczytać danych"
+
+msgid "Nothing to show"
+msgstr "Brak danych do pokazania"
+
+msgid "Updated %1"
+msgstr "Aktualizacja: %1"
+
+msgid "Refresh every (seconds):"
+msgstr "Odświeżaj co (sekundy):"
+
+msgid "Warn above (%):"
+msgstr "Ostrzegaj powyżej (%):"
