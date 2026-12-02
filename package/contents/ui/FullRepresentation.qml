@@ -9,20 +9,32 @@ import org.kde.kirigami as Kirigami
 PlasmaExtras.Representation {
     id: full
 
-    Layout.minimumWidth: Kirigami.Units.gridUnit * 18
-    Layout.minimumHeight: Kirigami.Units.gridUnit * 12
-    Layout.preferredWidth: Kirigami.Units.gridUnit * 22
-    Layout.preferredHeight: Kirigami.Units.gridUnit * 20
+    Layout.minimumWidth: Kirigami.Units.gridUnit * 22
+    Layout.minimumHeight: Kirigami.Units.gridUnit * 14
+    Layout.preferredWidth: Kirigami.Units.gridUnit * 28
+    Layout.preferredHeight: Kirigami.Units.gridUnit * 26
 
     collapseMarginsHint: true
 
     header: PlasmaExtras.PlasmoidHeading {
         contentItem: RowLayout {
-            Kirigami.Heading {
+            spacing: Kirigami.Units.smallSpacing
+
+            ColumnLayout {
                 Layout.fillWidth: true
-                level: 3
-                text: i18n("KVM Virtual Machines")
-                elide: Text.ElideRight
+                spacing: 0
+                Kirigami.Heading {
+                    Layout.fillWidth: true
+                    level: 3
+                    text: i18n("Virtual machines")
+                    elide: Text.ElideRight
+                }
+                PlasmaComponents3.Label {
+                    visible: root.status !== null && root.status.total > 0
+                    font: Kirigami.Theme.smallFont
+                    opacity: 0.8
+                    text: root.status ? i18n("%1 of %2 running", root.status.running, root.status.total) : ""
+                }
             }
 
             PlasmaComponents3.BusyIndicator {
@@ -30,6 +42,15 @@ PlasmaExtras.Representation {
                 implicitHeight: implicitWidth
                 running: root.busy
                 visible: root.busy
+            }
+
+            PlasmaComponents3.ToolButton {
+                visible: !!(root.tools.karton || root.tools.virtManager)
+                icon.name: root.tools.karton ? "karton" : "virt-manager"
+                onClicked: root.openManager()
+                PlasmaComponents3.ToolTip.text: root.tools.karton ? i18n("Open Karton") : i18n("Open Virtual Machine Manager")
+                PlasmaComponents3.ToolTip.visible: hovered
+                Accessible.name: PlasmaComponents3.ToolTip.text
             }
 
             PlasmaComponents3.ToolButton {
@@ -55,45 +76,42 @@ PlasmaExtras.Representation {
         anchors.fill: parent
         spacing: Kirigami.Units.smallSpacing
 
+        Kirigami.InlineMessage {
+            Layout.fillWidth: true
+            type: Kirigami.MessageType.Error
+            text: root.actionError
+            visible: root.actionError !== ""
+            showCloseButton: true
+            onVisibleChanged: if (!visible) root.actionError = ""
+        }
+
         PlasmaComponents3.ScrollView {
             Layout.fillWidth: true
             Layout.fillHeight: true
 
             contentItem: ListView {
                 id: list
-                model: root.items
+                model: root.connections
+                spacing: Kirigami.Units.largeSpacing
                 clip: true
-                delegate: PlasmaComponents3.ItemDelegate {
-                    required property var modelData
-                    width: ListView.view.width
-                    contentItem: RowLayout {
-                        spacing: Kirigami.Units.smallSpacing
-                        Rectangle {
-                            implicitWidth: Kirigami.Units.gridUnit * 0.6
-                            implicitHeight: implicitWidth
-                            radius: width / 2
-                            color: root.severityColor(modelData.severity)
-                        }
-                        PlasmaComponents3.Label {
-                            Layout.fillWidth: true
-                            text: modelData.name
-                            textFormat: Text.PlainText
-                            elide: Text.ElideMiddle
-                        }
-                        PlasmaComponents3.Label {
-                            text: i18n("%1%", modelData.percent)
-                            color: modelData.severity === "ok" ? Kirigami.Theme.textColor : root.severityColor(modelData.severity)
-                        }
-                    }
+                reuseItems: false
+                delegate: ConnectionSection {
+                    width: list.width
+                    showHeader: root.connections.length > 1 || !modelData.local
                 }
 
                 PlasmaExtras.PlaceholderMessage {
                     anchors.centerIn: parent
                     width: parent.width - Kirigami.Units.gridUnit * 2
-                    visible: list.count === 0
-                    iconName: root.lastError !== "" ? "data-error" : "dialog-information"
-                    text: root.lastError !== "" ? i18n("Cannot read data") : (root.status ? i18n("Nothing to show") : i18n("Loading..."))
-                    explanation: root.lastError
+                    visible: list.count === 0 || (root.status !== null && root.status.total === 0 && root.connections.every(c => c.reachable))
+                    iconName: root.lastError !== "" ? "data-error" : "computer"
+                    text: {
+                        if (root.lastError !== "") return i18n("Cannot read virtual machines");
+                        if (!root.status) return i18n("Loading...");
+                        return i18n("No virtual machines");
+                    }
+                    explanation: root.lastError !== "" ? root.lastError
+                        : (root.status ? i18n("Create one in Virtual Machine Manager, or add more connections in the settings.") : "")
                 }
             }
         }

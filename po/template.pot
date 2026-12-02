@@ -10,56 +10,353 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:24 package/contents/ui/main.qml:29
-msgid "KVM Virtual Machines"
+#: package/contents/config/config.qml:12
+msgid "Notifications"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:39 package/contents/ui/FullRepresentation.qml:41 package/contents/ui/main.qml:37
+#: package/contents/ui/FullRepresentation.qml:29 package/contents/ui/main.qml:36
+msgid "Virtual machines"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:36 package/contents/ui/main.qml:97
+msgid "%1 of %2 running"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:51
+msgid "Open Karton"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:51 package/contents/ui/main.qml:49
+msgid "Open Virtual Machine Manager"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:60 package/contents/ui/FullRepresentation.qml:62 package/contents/ui/main.qml:44
 msgid "Refresh"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:47 package/contents/ui/FullRepresentation.qml:49
+#: package/contents/ui/FullRepresentation.qml:68 package/contents/ui/FullRepresentation.qml:70
 msgid "Configure..."
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:84
-msgid "%1%"
+#: package/contents/ui/FullRepresentation.qml:109
+msgid "Cannot read virtual machines"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:95
-msgid "Cannot read data"
-msgstr ""
-
-#: package/contents/ui/FullRepresentation.qml:95
-msgid "Nothing to show"
-msgstr ""
-
-#: package/contents/ui/FullRepresentation.qml:95 package/contents/ui/main.qml:54
+#: package/contents/ui/FullRepresentation.qml:110 package/contents/ui/main.qml:91
 msgid "Loading..."
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:107
+#: package/contents/ui/FullRepresentation.qml:111 package/contents/ui/main.qml:95
+msgid "No virtual machines"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:114
+msgid "Create one in Virtual Machine Manager, or add more connections in the settings."
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:125
 msgid "Updated %1"
 msgstr ""
 
-#: package/contents/ui/configGeneral.qml:14
-msgid "Refresh every (seconds):"
+#: package/contents/ui/VmDelegate.qml:58
+msgctxt "starts with the host"
+msgid "auto"
 msgstr ""
 
-#: package/contents/ui/configGeneral.qml:21
-msgid "Warn above (%):"
+#: package/contents/ui/VmDelegate.qml:61
+msgid "Starts with the host"
 msgstr ""
 
-#: package/contents/ui/main.qml:57
-msgid "Everything is fine"
+#: package/contents/ui/VmDelegate.qml:81
+msgid "CPU %1%"
 msgstr ""
 
-#: package/contents/ui/main.qml:57
-msgid "1 item needs attention"
-msgid_plural "%1 items need attention"
+#: package/contents/ui/VmDelegate.qml:83
+msgid "RAM %1 / %2"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:84
+msgid "RAM %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:86
+msgid "up %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:88 package/contents/ui/VmDelegate.qml:258
+msgid "1 vCPU"
+msgid_plural "%1 vCPUs"
 msgstr[0] ""
 msgstr[1] ""
 
-#: package/contents/ui/main.qml:94
+#: package/contents/ui/VmDelegate.qml:106 package/contents/ui/VmDelegate.qml:153
+msgid "Start"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:108
+msgid "Start %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:115 package/contents/ui/VmDelegate.qml:181
+msgid "Resume"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:117
+msgid "Resume %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:124
+msgid "SSH to %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:133
+msgid "Open console"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:135
+msgid "Open console of %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:142
+msgid "More actions"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:144
+msgid "More actions for %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:160
+msgid "Shut down"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:167
+msgid "Reboot"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:174
+msgid "Pause"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:188
+msgid "Force off..."
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:199
+msgid "Copy IP address"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:206
+msgid "Start with the host"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:227
+msgid "Force off %1? Like pulling the power plug: unsaved data in the guest is lost."
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:230
+msgid "Force off"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:235
+msgid "Cancel"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:253
+msgid "Resources:"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:265
+msgid "Disks:"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:272
+msgid "%1: %2 of %3 used"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:279
+msgid "Network:"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:285
+msgid "↓ %1/s  ↑ %2/s"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:292
+msgid "Disk I/O:"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:298
+msgid "read %1/s  write %2/s"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:305 package/contents/ui/VmDelegate.qml:328
+msgid "Addresses:"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:318
+msgid "Copy %1"
+msgstr ""
+
+#: package/contents/ui/VmDelegate.qml:336
+msgid "unknown (no DHCP lease from a libvirt network and no guest agent)"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:21
+msgid "Connections:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:30
+msgid "One libvirt URI per line, e.g. qemu:///system, qemu:///session or qemu+ssh://user@server/system. Remote hosts need SSH key login (no password prompt)."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:35
+msgid "Refresh every (seconds):"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:42
+msgid "Treat unreachable connections as errors"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:51
+msgid "SSH user:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:52
+msgid "from ~/.ssh/config"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:57
+msgid "SSH user per machine:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:60
+msgid "one per line, e.g.\nweb-01=admin\nwin11=piotr"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:65
+msgid "Terminal command:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:66
+msgid "Command that runs a program in a terminal, e.g. \"konsole -e\", \"kitty\" or \"alacritty -e\"."
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:76
+msgid "virsh:"
+msgstr ""
+
+#: package/contents/ui/configGeneral.qml:81
+msgid "Timeout (seconds):"
+msgstr ""
+
+#: package/contents/ui/configNotifications.qml:15
+msgid "Notifications:"
+msgstr ""
+
+#: package/contents/ui/configNotifications.qml:16
+msgid "When a machine stops, crashes or is paused"
+msgstr ""
+
+#: package/contents/ui/configNotifications.qml:21
+msgid "Also when a machine starts"
+msgstr ""
+
+#: package/contents/ui/configNotifications.qml:27
+msgid "Changes you make from the widget itself (start, shut down, pause...) are not notified."
+msgstr ""
+
+#: package/contents/ui/main.qml:74
+msgid "running"
+msgstr ""
+
+#: package/contents/ui/main.qml:75
+msgid "blocked"
+msgstr ""
+
+#: package/contents/ui/main.qml:77
+msgid "paused: I/O error"
+msgstr ""
+
+#: package/contents/ui/main.qml:78
+msgid "paused: watchdog"
+msgstr ""
+
+#: package/contents/ui/main.qml:79
+msgid "paused: error"
+msgstr ""
+
+#: package/contents/ui/main.qml:80
+msgid "paused"
+msgstr ""
+
+#: package/contents/ui/main.qml:81
+msgid "shutting down"
+msgstr ""
+
+#: package/contents/ui/main.qml:82
+msgid "shut off"
+msgstr ""
+
+#: package/contents/ui/main.qml:83
+msgid "crashed"
+msgstr ""
+
+#: package/contents/ui/main.qml:84
+msgid "suspended"
+msgstr ""
+
+#: package/contents/ui/main.qml:100
+msgid "%1: unreachable"
+msgstr ""
+
+#: package/contents/ui/main.qml:112
+msgctxt "age in seconds"
+msgid "%1s"
+msgstr ""
+
+#: package/contents/ui/main.qml:113
+msgctxt "age in minutes"
+msgid "%1m"
+msgstr ""
+
+#: package/contents/ui/main.qml:114
+msgctxt "age in hours"
+msgid "%1h"
+msgstr ""
+
+#: package/contents/ui/main.qml:115
+msgctxt "age in days"
+msgid "%1d"
+msgstr ""
+
+#: package/contents/ui/main.qml:186 package/contents/ui/main.qml:209
 msgid "Helper failed (exit code %1)"
+msgstr ""
+
+#: package/contents/ui/main.qml:207
+msgid "%1: %2"
+msgstr ""
+
+#: package/contents/ui/main.qml:268
+msgid "%1 crashed"
+msgstr ""
+
+#: package/contents/ui/main.qml:273
+msgid "%1 was paused because of an error"
+msgstr ""
+
+#: package/contents/ui/main.qml:273
+msgid "%1 was paused"
+msgstr ""
+
+#: package/contents/ui/main.qml:278
+msgid "%1 stopped"
+msgstr ""
+
+#: package/contents/ui/main.qml:282
+msgid "%1 started"
+msgstr ""
+
+#: package/contents/ui/main.qml:288
+msgid "Connection: %1"
 msgstr ""
