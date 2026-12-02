@@ -35,6 +35,9 @@ bridged guests install the QEMU guest agent in the guest.
 
 ## Installation
 
+**From the [KDE Store](https://store.kde.org/p/2383312):** right-click the panel, *Add Widgets...*,
+*Get New Widgets...*, search for "KVM Virtual Machines".
+
 **From a release:** download the `.plasmoid` file from
 [Releases](https://github.com/spidero/kvm-plasmoid/releases) and run
 
