@@ -12,44 +12,268 @@ msgstr ""
 msgid "General"
 msgstr "Ogólne"
 
-msgid "KVM Virtual Machines"
-msgstr "Maszyny wirtualne KVM"
+msgid "Notifications"
+msgstr "Powiadomienia"
+
+msgid "Virtual machines"
+msgstr "Maszyny wirtualne"
+
+msgid "%1 of %2 running"
+msgstr "Działa %1 z %2"
+
+msgid "Open Karton"
+msgstr "Otwórz Karton"
+
+msgid "Open Virtual Machine Manager"
+msgstr "Otwórz Menedżera maszyn wirtualnych"
 
 msgid "Refresh"
 msgstr "Odśwież"
 
-msgid "Loading..."
-msgstr "Wczytywanie…"
-
-msgid "1 item needs attention"
-msgid_plural "%1 items need attention"
-msgstr[0] "1 element wymaga uwagi"
-msgstr[1] "%1 elementy wymagają uwagi"
-msgstr[2] "%1 elementów wymaga uwagi"
-
-msgid "Everything is fine"
-msgstr "Wszystko w porządku"
-
-msgid "Helper failed (exit code %1)"
-msgstr "Błąd skryptu pomocniczego (kod wyjścia %1)"
-
 msgid "Configure..."
 msgstr "Konfiguruj…"
 
-msgid "%1%"
-msgstr "%1%"
+msgid "Cannot read virtual machines"
+msgstr "Nie można odczytać maszyn wirtualnych"
 
-msgid "Cannot read data"
-msgstr "Nie można odczytać danych"
+msgid "Loading..."
+msgstr "Wczytywanie…"
 
-msgid "Nothing to show"
-msgstr "Brak danych do pokazania"
+msgid "No virtual machines"
+msgstr "Brak maszyn wirtualnych"
+
+msgid "Create one in Virtual Machine Manager, or add more connections in the settings."
+msgstr "Utwórz maszynę w Menedżerze maszyn wirtualnych albo dodaj połączenia w ustawieniach."
 
 msgid "Updated %1"
 msgstr "Aktualizacja: %1"
 
+msgid "Starts with the host"
+msgstr "Uruchamiana razem z hostem"
+
+msgid "CPU %1%"
+msgstr "CPU %1%"
+
+msgid "RAM %1 / %2"
+msgstr "RAM %1 / %2"
+
+msgid "RAM %1"
+msgstr "RAM %1"
+
+msgid "up %1"
+msgstr "od %1"
+
+msgid "1 vCPU"
+msgid_plural "%1 vCPUs"
+msgstr[0] "1 vCPU"
+msgstr[1] "%1 vCPU"
+msgstr[2] "%1 vCPU"
+
+msgid "Start"
+msgstr "Uruchom"
+
+msgid "Start %1"
+msgstr "Uruchom %1"
+
+msgid "Resume"
+msgstr "Wznów"
+
+msgid "Resume %1"
+msgstr "Wznów %1"
+
+msgid "SSH to %1"
+msgstr "SSH do %1"
+
+msgid "Open console"
+msgstr "Otwórz konsolę"
+
+msgid "Open console of %1"
+msgstr "Otwórz konsolę %1"
+
+msgid "More actions"
+msgstr "Więcej działań"
+
+msgid "More actions for %1"
+msgstr "Więcej działań dla %1"
+
+msgid "Shut down"
+msgstr "Wyłącz"
+
+msgid "Reboot"
+msgstr "Uruchom ponownie"
+
+msgid "Pause"
+msgstr "Wstrzymaj"
+
+msgid "Force off..."
+msgstr "Wyłącz siłowo…"
+
+msgid "Copy IP address"
+msgstr "Kopiuj adres IP"
+
+msgid "Start with the host"
+msgstr "Uruchamiaj razem z hostem"
+
+msgid "Force off %1? Like pulling the power plug: unsaved data in the guest is lost."
+msgstr "Wyłączyć siłowo %1? To jak wyciągnięcie wtyczki: niezapisane dane w maszynie przepadną."
+
+msgid "Force off"
+msgstr "Wyłącz siłowo"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Resources:"
+msgstr "Zasoby:"
+
+msgid "Disks:"
+msgstr "Dyski:"
+
+msgid "%1: %2 of %3 used"
+msgstr "%1: zajęte %2 z %3"
+
+msgid "Network:"
+msgstr "Sieć:"
+
+msgid "↓ %1/s  ↑ %2/s"
+msgstr "↓ %1/s  ↑ %2/s"
+
+msgid "Disk I/O:"
+msgstr "Dysk I/O:"
+
+msgid "read %1/s  write %2/s"
+msgstr "odczyt %1/s  zapis %2/s"
+
+msgid "Addresses:"
+msgstr "Adresy:"
+
+msgid "Copy %1"
+msgstr "Kopiuj %1"
+
+msgid "unknown (no DHCP lease from a libvirt network and no guest agent)"
+msgstr "nieznane (brak dzierżawy DHCP z sieci libvirt i brak agenta gościa)"
+
+msgid "Connections:"
+msgstr "Połączenia:"
+
+msgid "One libvirt URI per line, e.g. qemu:///system, qemu:///session or qemu+ssh://user@server/system. Remote hosts need SSH key login (no password prompt)."
+msgstr "Jeden adres libvirt w wierszu, np. qemu:///system, qemu:///session albo qemu+ssh://user@serwer/system. Zdalne hosty wymagają logowania kluczem SSH (bez pytania o hasło)."
+
 msgid "Refresh every (seconds):"
 msgstr "Odświeżaj co (sekundy):"
 
-msgid "Warn above (%):"
-msgstr "Ostrzegaj powyżej (%):"
+msgid "Treat unreachable connections as errors"
+msgstr "Traktuj niedostępne połączenia jako błąd"
+
+msgid "SSH user:"
+msgstr "Użytkownik SSH:"
+
+msgid "from ~/.ssh/config"
+msgstr "z ~/.ssh/config"
+
+msgid "SSH user per machine:"
+msgstr "Użytkownik SSH dla maszyny:"
+
+msgid "one per line, e.g.\nweb-01=admin\nwin11=piotr"
+msgstr "po jednym w wierszu, np.\nweb-01=admin\nwin11=piotr"
+
+msgid "Terminal command:"
+msgstr "Polecenie terminala:"
+
+msgid "Command that runs a program in a terminal, e.g. \"konsole -e\", \"kitty\" or \"alacritty -e\"."
+msgstr "Polecenie uruchamiające program w terminalu, np. „konsole -e”, „kitty” albo „alacritty -e”."
+
+msgid "virsh:"
+msgstr "virsh:"
+
+msgid "Timeout (seconds):"
+msgstr "Limit czasu (sekundy):"
+
+msgid "Notifications:"
+msgstr "Powiadomienia:"
+
+msgid "When a machine stops, crashes or is paused"
+msgstr "Gdy maszyna się wyłączy, ulegnie awarii albo zostanie wstrzymana"
+
+msgid "Also when a machine starts"
+msgstr "Także gdy maszyna się uruchomi"
+
+msgid "Changes you make from the widget itself (start, shut down, pause...) are not notified."
+msgstr "Zmiany zrobione w samym widżecie (uruchomienie, wyłączenie, wstrzymanie…) nie dają powiadomień."
+
+msgid "running"
+msgstr "działa"
+
+msgid "blocked"
+msgstr "zablokowana"
+
+msgid "paused: I/O error"
+msgstr "wstrzymana: błąd I/O"
+
+msgid "paused: watchdog"
+msgstr "wstrzymana: watchdog"
+
+msgid "paused: error"
+msgstr "wstrzymana: błąd"
+
+msgid "paused"
+msgstr "wstrzymana"
+
+msgid "shutting down"
+msgstr "wyłącza się"
+
+msgid "shut off"
+msgstr "wyłączona"
+
+msgid "crashed"
+msgstr "awaria"
+
+msgid "suspended"
+msgstr "uśpiona"
+
+msgid "%1: unreachable"
+msgstr "%1: niedostępne"
+
+msgctxt "age in seconds"
+msgid "%1s"
+msgstr "%1 s"
+
+msgctxt "age in minutes"
+msgid "%1m"
+msgstr "%1 min"
+
+msgctxt "age in hours"
+msgid "%1h"
+msgstr "%1 h"
+
+msgctxt "age in days"
+msgid "%1d"
+msgstr "%1 d"
+
+msgid "Helper failed (exit code %1)"
+msgstr "Błąd skryptu pomocniczego (kod wyjścia %1)"
+
+msgid "%1: %2"
+msgstr "%1: %2"
+
+msgid "%1 crashed"
+msgstr "%1: awaria"
+
+msgid "%1 was paused because of an error"
+msgstr "%1 wstrzymana z powodu błędu"
+
+msgid "%1 was paused"
+msgstr "%1 wstrzymana"
+
+msgid "%1 stopped"
+msgstr "%1 wyłączona"
+
+msgid "%1 started"
+msgstr "%1 uruchomiona"
+
+msgid "Connection: %1"
+msgstr "Połączenie: %1"
+
+msgctxt "starts with the host"
+msgid "auto"
+msgstr "auto"

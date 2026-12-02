@@ -4,13 +4,48 @@
       xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
   <kcfgfile name=""/>
   <group name="General">
+    <entry name="connections" type="String">
+      <label>libvirt connection URIs, one per line</label>
+      <default>qemu:///system
+qemu:///session</default>
+    </entry>
     <entry name="refreshInterval" type="Int">
       <label>Refresh interval in seconds</label>
-      <default>60</default>
+      <default>15</default>
     </entry>
-    <entry name="warnPercent" type="Int">
-      <label>Example threshold: warn above this percentage</label>
-      <default>90</default>
+    <entry name="virshPath" type="String">
+      <label>virsh binary</label>
+      <default>virsh</default>
+    </entry>
+    <entry name="requestTimeout" type="Int">
+      <label>Timeout of a virsh call in seconds</label>
+      <default>10</default>
+    </entry>
+    <entry name="unreachableIsError" type="Bool">
+      <label>Treat unreachable connections as errors</label>
+      <default>false</default>
+    </entry>
+    <entry name="terminalCommand" type="String">
+      <label>Terminal command used for SSH</label>
+      <default>konsole -e</default>
+    </entry>
+    <entry name="sshUser" type="String">
+      <label>Default SSH user; empty means your ~/.ssh/config or local user</label>
+      <default></default>
+    </entry>
+    <entry name="sshUsers" type="String">
+      <label>SSH user per machine, one "machine=user" per line</label>
+      <default></default>
+    </entry>
+  </group>
+  <group name="Notifications">
+    <entry name="notificationsEnabled" type="Bool">
+      <label>Send desktop notifications</label>
+      <default>true</default>
+    </entry>
+    <entry name="notifyStarts" type="Bool">
+      <label>Also notify when a machine starts</label>
+      <default>false</default>
     </entry>
   </group>
 </kcfg>
