@@ -71,6 +71,8 @@ ColumnLayout {
                     font: Kirigami.Theme.smallFont
                     opacity: 0.8
                     elide: Text.ElideRight
+                    wrapMode: Text.Wrap
+                    maximumLineCount: 2
                     textFormat: Text.PlainText
                     color: root.stateSeverity(vmRow.vm) === "error" || root.stateSeverity(vmRow.vm) === "warning"
                         ? root.severityColor(root.stateSeverity(vmRow.vm)) : Kirigami.Theme.textColor

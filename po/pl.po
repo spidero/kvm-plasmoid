@@ -61,7 +61,7 @@ msgid "RAM %1"
 msgstr "RAM %1"
 
 msgid "up %1"
-msgstr "działa %1"
+msgstr "od %1"
 
 msgid "1 vCPU"
 msgid_plural "%1 vCPUs"
